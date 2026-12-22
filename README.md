@@ -16,6 +16,9 @@
 
 - [Introducing System One and Jev](https://typesafe.ai/blog/introducing-system-one-models-and-jev) - TypeSafe announcement of the decision-model category and Jev. Direct API, not a gateway.
 - [Jev 1.14 Release](https://typesafe.ai/blog/jev-1-14) - TypeSafe post releasing `jev-1.14.0` with experimental image input, a `box` question type that returns a bounding box, and opt-in long context.
+- [Google AI Studio Decisions API Docs](https://aistudio.google.com/docs/decisions-api) - Official Gemini API documentation for answering typed yes/no, choice, and score questions across text, images, audio, video, and PDFs.
+- [Google Cloud Gemini Decisions API Overview](https://docs.cloud.google.com/gemini/platform/models/capabilities/decisions) - Google Cloud documentation for the stateless single-pass Decisions API returning calibrated probabilities.
+- [OpenAI Decisions API Reference](https://developers.openai.com/api/reference/resources/decisions/methods/create/) - Official OpenAI API reference for creating structured decisions.
 
 ## Models
 
@@ -72,6 +75,7 @@
 - [GLiDE](https://fastino.ai/blog/glide-decision-model-family) - Fastino family of five open-weight decision models from 0.4B to 27B on the System One schema, returning a probability for every option in one forward pass, with looped middle layers in the 27B and 9B.
 - [REAX 1.3](https://huggingface.co/decisionmodels/REAX-1.3) - Apache-2.0 decision model from the REAX lab on Bittensor subnet 92 that averages the per-option probabilities of two blended fine-tunes on one GPU and serves a Jev-compatible `/v1/systemone` API.
 - [karpo-decision-31B](https://huggingface.co/MachinePulseAI/karpo-decision-31B) - MachinePulse text-only decision model fine-tuned from Gemma 4 31B with a linear readout over up to 255 options, answering choice, noul, and score questions through `POST /v1/systemone`. MachinePulse Community License.
+- [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/) - Google's frontier decision model announcement with faster multimodal routing, lower latency, and 256K context support.
 
 ## Gateways
 
@@ -94,6 +98,7 @@
 - [TypeSafe JavaScript SDK](https://github.com/typesafe-ai/typesafe-sdk-js) - Official TypeScript and JavaScript library for the TypeSafe API.
 - [AnyDecisionModel](https://github.com/mattt/AnyDecisionModel) - Apache-2.0 Swift package for typed yes/no, choice, and score decisions with probabilities, backed by local MLX, Core AI, or llama.cpp models, Clef decision heads, Jev, or Ollama.
 - [decision-pony](https://github.com/CyanSalt/decision-pony) - TypeScript library that converts OpenAI Decisions API requests to Chat Completions, Responses, or Anthropic Messages requests and back so those APIs can act as a Decisions polyfill, and also converts to and from the TypeSafe Jev API.
+- [AI SDK Core Decisions](https://ai-sdk.dev/docs/ai-sdk-core/decisions) - Vercel AI SDK documentation for `experimental_decide`, evaluating named questions against shared state with a decision model.
 
 ## Runtimes
 
@@ -106,6 +111,9 @@
 - [llama.cpp decision models](https://huggingface.co/blog/ggml-org/decision-models-in-llamacpp) - Local `/v1/systemone` endpoint in the llama.cpp server for Jev-style choice, score, and noul questions, with GGUF builds of models such as Julia-1, Laya, Kev-4B, and OpenJev.
 - [vLLM Structured Decisions Models](https://docs.vllm.ai/en/latest/models/structured_decisions_models/) - vLLM docs for its text-only implementation of OpenAI's `POST /v1/decisions` API on self-served models.
 - [DecisionFormer](https://huggingface.co/blog/FrontiersMind/decisionformer) - FrontiersMind open-source library for fine-tuning any Hugging Face model into a calibrated one-pass decision model with full fine-tuning, LoRA, or QLoRA, and serving it as an API.
+- [Verdict](https://github.com/PyModel/verdict) - macOS menu bar app that runs the Decider v1.3 decision model locally on Apple silicon and serves the Decisions API on localhost.
+- [sys1](https://github.com/alvarobartt/sys1) - Rust self-hosted runtime for fast structured decisions on open models with a TypeSafe AI-compatible API.
+- [AnyDecide](https://github.com/alleyxd/AnyDecide) - Local runtime that turns any local language model into a typed, probabilistic decision API.
 
 ## Articles and Press
 
@@ -143,11 +151,14 @@
 - [How to Use the Gemini Decisions API](https://flaviocopes.com/gemini-decisions-api/) - Flavio Copes tutorial calling Gemini Decision 1 from Node.js with `noul`, `choice`, and `score` questions and branching on the probabilities.
 - [Towards Foundation Decision Models: Drex](https://arxiv.org/abs/2611.07854) - Nace paper on four open Drex decision models from 8B to 27B, trained with supervised fine-tuning plus reinforcement learning from adjusted feedback (RLAF), with Decision Index, latency, and option-reordering results.
 - [Google's Gemini Decisions API to Handle Up to 1,000 Questions per Request](https://www.infoworld.com/article/4247774/googles-gemini-decisions-api-to-handle-up-to-1000-questions-per-request.html) - InfoWorld on Gemini Decision 1 pricing, latency, and limits compared with OpenAI's Decisions API, with analyst views on production risks.
+- [Predicate, Choice, and Score (OpenAI API Training)](https://developers.openai.com/api/training/decisions-api/2-predicate-choice-and-score) - OpenAI training module covering how to classify, check criteria, and rubric-score inputs with the Decisions API.
+- [Decision models compared: APIs that return probabilities, not prose](https://whichmodelhq.com/guides/decision-models-compared) - Guide comparing System One decision models and APIs that return typed values with calibrated probabilities.
 
 ## Related
 
 - [Awesome Claude Managed Agents](https://github.com/paulmeller/awesome-managed-agents) - Curated list for Anthropic’s managed agent runtime.
 - [Awesome Agent Client Protocol](https://github.com/paulmeller/awesome-agent-client-protocol) - Curated list for ACP.
+- [Decisions API Explainer (Googlers)](https://github.com/explainers-by-googlers/decisions-api) - Explainer exploring fast, type-safe, on-device ML decisions, classification, scoring, and ranking.
 
 ## Contributing
 
