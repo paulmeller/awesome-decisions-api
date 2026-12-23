@@ -19,6 +19,9 @@
 - [Google AI Studio Decisions API Docs](https://aistudio.google.com/docs/decisions-api) - Official Gemini API documentation for answering typed yes/no, choice, and score questions across text, images, audio, video, and PDFs.
 - [Google Cloud Gemini Decisions API Overview](https://docs.cloud.google.com/gemini/platform/models/capabilities/decisions) - Google Cloud documentation for the stateless single-pass Decisions API returning calibrated probabilities.
 - [OpenAI Decisions API Reference](https://developers.openai.com/api/reference/resources/decisions/methods/create/) - Official OpenAI API reference for creating structured decisions.
+- [Microsoft Edge Decisions API Docs](https://learn.microsoft.com/en-us/microsoft-edge/web-ai/decisions-api) - Microsoft Learn documentation for Microsoft Edge's experimental Web AI Decisions API for structured text classification.
+- [Google Cloud Gemini Decisions API Developer Guide](https://docs.cloud.google.com/gemini/platform/models/capabilities/decisions/developer-guide) - Google Cloud developer guide for evaluating structured decisions with the Gemini Decisions API.
+- [Getting Started with the Gemini Decisions API (Codelab)](https://codelabs.developers.google.com/getting-started-with-gemini-decisions-api) - Hands-on Google Codelab walking through structured yes/no, choice, and score judgments with the Gemini Decisions API.
 
 ## Models
 
@@ -91,6 +94,7 @@
 - [TrustedRouter Decide](https://aws.trustedrouter.com/docs/decide) - Attested gateway with `POST /api/alpha/decide` for boolean, choice, and score questions across tuned decision configurations and chat models.
 - [Triton AI Decisions](https://docs.tritonai.ucsd.edu/llm-api/decisions) - UC San Diego API offering a beta decisions model through both the OpenAI Decisions format and the SystemOne format.
 - [Vercel AI Gateway Gemini Decision 1](https://vercel.com/changelog/gemini-decision-1-now-available-on-ai-gateway) - Gemini Decision 1 as `google/gemini-decision-1` through the AI SDK and the `/v1/decisions` endpoint.
+- [B.AI Decisions API](https://docs.b.ai/llmservice/api/decisions-api/) - B.AI LLM service Decisions API (`POST /v1/decisions`) for classification, scoring, and yes/no judgments.
 
 ## SDKs
 
