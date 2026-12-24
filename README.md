@@ -95,6 +95,7 @@
 - [Triton AI Decisions](https://docs.tritonai.ucsd.edu/llm-api/decisions) - UC San Diego API offering a beta decisions model through both the OpenAI Decisions format and the SystemOne format.
 - [Vercel AI Gateway Gemini Decision 1](https://vercel.com/changelog/gemini-decision-1-now-available-on-ai-gateway) - Gemini Decision 1 as `google/gemini-decision-1` through the AI SDK and the `/v1/decisions` endpoint.
 - [B.AI Decisions API](https://docs.b.ai/llmservice/api/decisions-api/) - B.AI LLM service Decisions API (`POST /v1/decisions`) for classification, scoring, and yes/no judgments.
+- [OpenRouter Decisions API](https://openrouter.ai/docs/guides/features/decisions) - OpenRouter documentation for `POST /api/v1/decisions`, querying System One decision models with typed noul, choice, and score questions.
 
 ## SDKs
 
@@ -118,6 +119,7 @@
 - [Verdict](https://github.com/PyModel/verdict) - macOS menu bar app that runs the Decider v1.3 decision model locally on Apple silicon and serves the Decisions API on localhost.
 - [sys1](https://github.com/alvarobartt/sys1) - Rust self-hosted runtime for fast structured decisions on open models with a TypeSafe AI-compatible API.
 - [AnyDecide](https://github.com/alleyxd/AnyDecide) - Local runtime that turns any local language model into a typed, probabilistic decision API.
+- [Jupiter](https://github.com/janmm97/jupiter) - Local LLM classifier and document reranker for Python and coding agents supporting Choice, Score, and Noul questions.
 
 ## Articles and Press
 
@@ -157,12 +159,17 @@
 - [Google's Gemini Decisions API to Handle Up to 1,000 Questions per Request](https://www.infoworld.com/article/4247774/googles-gemini-decisions-api-to-handle-up-to-1000-questions-per-request.html) - InfoWorld on Gemini Decision 1 pricing, latency, and limits compared with OpenAI's Decisions API, with analyst views on production risks.
 - [Predicate, Choice, and Score (OpenAI API Training)](https://developers.openai.com/api/training/decisions-api/2-predicate-choice-and-score) - OpenAI training module covering how to classify, check criteria, and rubric-score inputs with the Decisions API.
 - [Decision models compared: APIs that return probabilities, not prose](https://whichmodelhq.com/guides/decision-models-compared) - Guide comparing System One decision models and APIs that return typed values with calibrated probabilities.
+- [Decision models in GitHub Copilot](https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/) - GitHub Changelog announcing public preview support for decision models in the Copilot SDK and noninteractive Copilot CLI.
+- [Choice, Score and Noul: the three primitives](https://systemonemodels.org/guides/choice-score-noul/) - System One Models guide explaining the three decision model question types, their limits, and how confidence is derived.
 
 ## Related
 
 - [Awesome Claude Managed Agents](https://github.com/paulmeller/awesome-managed-agents) - Curated list for Anthropic’s managed agent runtime.
 - [Awesome Agent Client Protocol](https://github.com/paulmeller/awesome-agent-client-protocol) - Curated list for ACP.
 - [Decisions API Explainer (Googlers)](https://github.com/explainers-by-googlers/decisions-api) - Explainer exploring fast, type-safe, on-device ML decisions, classification, scoring, and ranking.
+- [lint-anything](https://github.com/andrueandersoncs/lint-anything) - Repository policy checker that turns plain-English rules into checks judged by any conforming decision model.
+- [Zero-Output Multimodal Auditing (ZOMA)](https://github.com/tanaikech/gemini-decisions-api-python) - Python CLI and library for auditing PDFs, drafts, and images against criteria using the Gemini Decisions API.
+- [gemini-decision-router](https://github.com/kweinmeister/gemini-decision-router) - Calibrated multimodal model and thinking-level router built on Google's Gemini Decisions API.
 
 ## Contributing
 
