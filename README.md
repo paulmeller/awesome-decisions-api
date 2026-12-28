@@ -22,6 +22,7 @@
 - [Microsoft Edge Decisions API Docs](https://learn.microsoft.com/en-us/microsoft-edge/web-ai/decisions-api) - Microsoft Learn documentation for Microsoft Edge's experimental Web AI Decisions API for structured text classification.
 - [Google Cloud Gemini Decisions API Developer Guide](https://docs.cloud.google.com/gemini/platform/models/capabilities/decisions/developer-guide) - Google Cloud developer guide for evaluating structured decisions with the Gemini Decisions API.
 - [Getting Started with the Gemini Decisions API (Codelab)](https://codelabs.developers.google.com/getting-started-with-gemini-decisions-api) - Hands-on Google Codelab walking through structured yes/no, choice, and score judgments with the Gemini Decisions API.
+- [Jev 1.16 Release](https://typesafe.ai/blog/jev-1-16) - TypeSafe post releasing `jev-1.16.0`, its first long-term support model, with a 12-month deprecation notice and a guaranteed lifespan of 24 months, published December 16, 2026.
 
 ## Models
 
@@ -79,6 +80,15 @@
 - [REAX 1.3](https://huggingface.co/decisionmodels/REAX-1.3) - Apache-2.0 decision model from the REAX lab on Bittensor subnet 92 that averages the per-option probabilities of two blended fine-tunes on one GPU and serves a Jev-compatible `/v1/systemone` API.
 - [karpo-decision-31B](https://huggingface.co/MachinePulseAI/karpo-decision-31B) - MachinePulse text-only decision model fine-tuned from Gemma 4 31B with a linear readout over up to 255 options, answering choice, noul, and score questions through `POST /v1/systemone`. MachinePulse Community License.
 - [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/) - Google's frontier decision model announcement with faster multimodal routing, lower latency, and 256K context support.
+- [Drex Max v2.5](https://www.nace.ai/blog/drex-max-v2-5) - Nace.AI release of Drex Max v2.5, a generally available decision model on Gemma 4 31B that reads text and images and returns a probability for every option, published December 24, 2026.
+- [NVIDIA Nemotron 3.5 Decision](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4) - NVIDIA open 8B decision model that reads supplied evidence and returns choices, yes/no probabilities, or rubric scores for model and tool selection, action review, and triage.
+- [LingDT-Decision-Fast-1.1](https://huggingface.co/antdigital-ai/LingDT-Decision-Fast-1.1) - Ant Digital non-autoregressive decision model built on Ling-3.0-Tiny that supports native Multi-choice and Extract alongside Choice, Noul, and Score.
+- [Minimodels Decision Fast](https://huggingface.co/minimodels-ai/decision-fast) - Minimodels single-pass 31B typed-decision model (Apache-2.0) for choice, noul, and score questions, served by the Minimodels Skyfall inference engine.
+- [Uzhi-Decide-4B](https://huggingface.co/Uzhi-AI/Uzhi-Decide-4B) - Uzhi AI open-weights 4B System 1 typed-decision model (Apache-2.0) post-trained from Qwen3.5-4B that returns probability distributions over choice, noul, and score questions in a single forward pass.
+- [SenseNova-Decision-4B](https://huggingface.co/sensenova/SenseNova-Decision-4B) - SenseNova lightweight multimodal decision model (Apache-2.0) with 4B parameters that supports text, image, and video inputs and a context window of up to 256K tokens.
+- [Artemis-Decision-35B](https://huggingface.co/turintech/Artemis-Decision-35B) - TurinTech 35B mixture-of-experts text decision model, a fine-tune of Qwen4-35B-A3B, that takes a state and questions and returns a probability for every option without generating chat responses.
+- [VLX-Decide](https://github.com/om-ai-lab/VLX-Decide) - OmAI decision model for multimodal agents that frames routing, safety checks, GUI control selection, and object or video-interval location as structured decisions.
+- [Valen](https://github.com/Valen-Team/Valen) - Open multimodal System One decision models from 0.8B to 27B for text, images, and video that return calibrated probabilities over supplied candidates and bounding boxes in a single forward pass.
 
 ## Gateways
 
@@ -96,6 +106,8 @@
 - [Vercel AI Gateway Gemini Decision 1](https://vercel.com/changelog/gemini-decision-1-now-available-on-ai-gateway) - Gemini Decision 1 as `google/gemini-decision-1` through the AI SDK and the `/v1/decisions` endpoint.
 - [B.AI Decisions API](https://docs.b.ai/llmservice/api/decisions-api/) - B.AI LLM service Decisions API (`POST /v1/decisions`) for classification, scoring, and yes/no judgments.
 - [OpenRouter Decisions API](https://openrouter.ai/docs/guides/features/decisions) - OpenRouter documentation for `POST /api/v1/decisions`, querying System One decision models with typed noul, choice, and score questions.
+- [Vercel AI Gateway Gemini Decision 2](https://vercel.com/changelog/gemini-decision-2-now-available-on-ai-gateway) - Vercel changelog adding Gemini Decision 2 as `google/gemini-decision-2` on AI Gateway, with text and image inputs on the Decisions and TypeSafe-compatible APIs.
+- [Auto Routing on Vercel AI Gateway](https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway) - Vercel changelog for Auto Routing in public beta, where AI Gateway's `vercel/decision` decision model rates each request across four difficulty tiers before the gateway picks a model.
 
 ## SDKs
 
@@ -161,6 +173,8 @@
 - [Decision models compared: APIs that return probabilities, not prose](https://whichmodelhq.com/guides/decision-models-compared) - Guide comparing System One decision models and APIs that return typed values with calibrated probabilities.
 - [Decision models in GitHub Copilot](https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/) - GitHub Changelog announcing public preview support for decision models in the Copilot SDK and noninteractive Copilot CLI.
 - [Choice, Score and Noul: the three primitives](https://systemonemodels.org/guides/choice-score-noul/) - System One Models guide explaining the three decision model question types, their limits, and how confidence is derived.
+- [The Databricks Decisions API is now generally available](https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms) - Databricks blog announcing general availability of its Decisions API with multimodal support, called through the REST API or Databricks SQL.
+- [What Is a Decision Model? How It Works](https://www.marktechpost.com/2026/12/28/what-is-a-decision-model/) - MarkTechPost explainer, published December 28, 2026, on decision models that pick from answers defined in advance and return a probability for each option instead of writing text.
 
 ## Related
 
