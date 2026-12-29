@@ -89,6 +89,8 @@
 - [Artemis-Decision-35B](https://huggingface.co/turintech/Artemis-Decision-35B) - TurinTech 35B mixture-of-experts text decision model, a fine-tune of Qwen4-35B-A3B, that takes a state and questions and returns a probability for every option without generating chat responses.
 - [VLX-Decide](https://github.com/om-ai-lab/VLX-Decide) - OmAI decision model for multimodal agents that frames routing, safety checks, GUI control selection, and object or video-interval location as structured decisions.
 - [Valen](https://github.com/Valen-Team/Valen) - Open multimodal System One decision models from 0.8B to 27B for text, images, and video that return calibrated probabilities over supplied candidates and bounding boxes in a single forward pass.
+- [jina-decision-v1](https://jina.ai/news/jina-decision-v1-a-general-decision-model-that-leads-on-security/) - Jina AI decision model that answers closed questions about a text state in one pass and returns a probability for every option.
+- [Cloudflare Clef 2](https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/) - Cloudflare announcement of Clef 2, the second generation of its multimodal decision model, available on Workers AI.
 
 ## Gateways
 
@@ -132,6 +134,8 @@
 - [sys1](https://github.com/alvarobartt/sys1) - Rust self-hosted runtime for fast structured decisions on open models with a TypeSafe AI-compatible API.
 - [AnyDecide](https://github.com/alleyxd/AnyDecide) - Local runtime that turns any local language model into a typed, probabilistic decision API.
 - [Jupiter](https://github.com/janmm97/jupiter) - Local LLM classifier and document reranker for Python and coding agents supporting Choice, Score, and Noul questions.
+- [Flide](https://github.com/OmniJev/Flide) - Apache-2.0 inference infrastructure for Jev-style decision models that serves the Jev `/v1/systemone` API.
+- [switch](https://github.com/osolmaz/switch) - Harness framework that runs a decision model in a loop, letting it pick among finite choices on each step.
 
 ## Articles and Press
 
@@ -175,6 +179,9 @@
 - [Choice, Score and Noul: the three primitives](https://systemonemodels.org/guides/choice-score-noul/) - System One Models guide explaining the three decision model question types, their limits, and how confidence is derived.
 - [The Databricks Decisions API is now generally available](https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms) - Databricks blog announcing general availability of its Decisions API with multimodal support, called through the REST API or Databricks SQL.
 - [What Is a Decision Model? How It Works](https://www.marktechpost.com/2026/12/28/what-is-a-decision-model/) - MarkTechPost explainer, published December 28, 2026, on decision models that pick from answers defined in advance and return a probability for each option instead of writing text.
+- [How To Use Decision Models for Evals](https://hamel.dev/blog/posts/decision-model-evals/) - Guide by Hamel Husain and Antaripa Saha on choosing a decision model for evals, tuning its threshold, and interpreting its scores.
+- [Inference engineering for decision models](https://www.baseten.co/blog/inference-engineering-for-decision-models/) - Baseten article on the inference engineering work needed to serve decision models with low latency at scale.
+- [Not all decision models are created equal: model cascades need calibrated ones](https://samaya.ai/blog/calibrated-decision-models) - Samaya comparison of three decision models on search routing, examining how calibrated probabilities help escalate queries.
 
 ## Related
 
