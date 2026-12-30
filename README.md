@@ -118,6 +118,8 @@
 - [AnyDecisionModel](https://github.com/mattt/AnyDecisionModel) - Apache-2.0 Swift package for typed yes/no, choice, and score decisions with probabilities, backed by local MLX, Core AI, or llama.cpp models, Clef decision heads, Jev, or Ollama.
 - [decision-pony](https://github.com/CyanSalt/decision-pony) - TypeScript library that converts OpenAI Decisions API requests to Chat Completions, Responses, or Anthropic Messages requests and back so those APIs can act as a Decisions polyfill, and also converts to and from the TypeSafe Jev API.
 - [AI SDK Core Decisions](https://ai-sdk.dev/docs/ai-sdk-core/decisions) - Vercel AI SDK documentation for `experimental_decide`, evaluating named questions against shared state with a decision model.
+- [laya-php](https://github.com/marcreichel/laya-php) - Laravel-ready PHP SDK for Laya that returns typed decisions with confidence scores from a self-hosted server.
+- [ContextGem](https://github.com/shcherbak-ai/contextgem) - Document extraction library that uses decision models alongside LLMs to answer yes/no, label, and scale questions with probabilities.
 
 ## Runtimes
 
@@ -136,6 +138,8 @@
 - [Jupiter](https://github.com/janmm97/jupiter) - Local LLM classifier and document reranker for Python and coding agents supporting Choice, Score, and Noul questions.
 - [Flide](https://github.com/OmniJev/Flide) - Apache-2.0 inference infrastructure for Jev-style decision models that serves the Jev `/v1/systemone` API.
 - [switch](https://github.com/osolmaz/switch) - Harness framework that runs a decision model in a loop, letting it pick among finite choices on each step.
+- [ippon](https://github.com/sqwishai/ippon) - Local runtime for decision models on Mac, processing text, audio, images, and video.
+- [JevAny](https://github.com/SimpleJev/JevAny) - Open infrastructure for training, evaluating, and deploying decision models that return choices and their probabilities.
 
 ## Articles and Press
 
@@ -182,6 +186,7 @@
 - [How To Use Decision Models for Evals](https://hamel.dev/blog/posts/decision-model-evals/) - Guide by Hamel Husain and Antaripa Saha on choosing a decision model for evals, tuning its threshold, and interpreting its scores.
 - [Inference engineering for decision models](https://www.baseten.co/blog/inference-engineering-for-decision-models/) - Baseten article on the inference engineering work needed to serve decision models with low latency at scale.
 - [Not all decision models are created equal: model cascades need calibrated ones](https://samaya.ai/blog/calibrated-decision-models) - Samaya comparison of three decision models on search routing, examining how calibrated probabilities help escalate queries.
+- [MOBIUS-1 Flash: the Loop Transformer that decides](https://vllm-sr.ai/blog/mobius-1-flash/) - Release announcement from vLLM Semantic Router for an open 9B decision model that makes choices, answers yes or no, and gives scores.
 
 ## Related
 
