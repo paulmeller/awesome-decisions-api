@@ -187,6 +187,7 @@
 - [Inference engineering for decision models](https://www.baseten.co/blog/inference-engineering-for-decision-models/) - Baseten article on the inference engineering work needed to serve decision models with low latency at scale.
 - [Not all decision models are created equal: model cascades need calibrated ones](https://samaya.ai/blog/calibrated-decision-models) - Samaya comparison of three decision models on search routing, examining how calibrated probabilities help escalate queries.
 - [MOBIUS-1 Flash: the Loop Transformer that decides](https://vllm-sr.ai/blog/mobius-1-flash/) - Release announcement from vLLM Semantic Router for an open 9B decision model that makes choices, answers yes or no, and gives scores.
+- [Do Gemini Decision 1 Thresholds Still Work on Decision 2?](https://www.edenai.co/post/gemini-decision-1-thresholds-decision-2) - Eden AI article on why thresholds and confidence gates tuned on Gemini Decision 1 must be recalibrated for Gemini Decision 2.
 
 ## Related
 
@@ -196,6 +197,11 @@
 - [lint-anything](https://github.com/andrueandersoncs/lint-anything) - Repository policy checker that turns plain-English rules into checks judged by any conforming decision model.
 - [Zero-Output Multimodal Auditing (ZOMA)](https://github.com/tanaikech/gemini-decisions-api-python) - Python CLI and library for auditing PDFs, drafts, and images against criteria using the Gemini Decisions API.
 - [gemini-decision-router](https://github.com/kweinmeister/gemini-decision-router) - Calibrated multimodal model and thinking-level router built on Google's Gemini Decisions API.
+- [decisions-mcp](https://github.com/daniel-munoz/decisions-mcp) - MCP server that gives Claude Code a fast, cheap decide tool backed by decision-model APIs such as OpenAI Decisions and TypeSafe Jev.
+- [steer](https://github.com/adhikasp/steer) - Asks a decision model on each prompt which rule from a catalog applies and injects only that rule, wired into opencode and Claude Code.
+- [codex-router](https://github.com/alexei-led/codex-router) - Codex CLI router that uses a classifier, Jev by default, to pick the model and reasoning effort for each turn.
+- [Codex Decision](https://github.com/elhaus-tools/Codex-Decision) - VS Code extension that trims repetitive lines from local Codex tool output using OpenAI Decisions by default, with optional TypeSafe Jev support.
+- [jevcore](https://github.com/PerryLink/jevcore) - TypeSafe Jev integration for DeepSeek Harness, MCP hosts, and plain Node that answers typed noul, choice, and score questions with probabilities.
 
 ## Contributing
 
