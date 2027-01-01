@@ -91,6 +91,9 @@
 - [Valen](https://github.com/Valen-Team/Valen) - Open multimodal System One decision models from 0.8B to 27B for text, images, and video that return calibrated probabilities over supplied candidates and bounding boxes in a single forward pass.
 - [jina-decision-v1](https://jina.ai/news/jina-decision-v1-a-general-decision-model-that-leads-on-security/) - Jina AI decision model that answers closed questions about a text state in one pass and returns a probability for every option.
 - [Cloudflare Clef 2](https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/) - Cloudflare announcement of Clef 2, the second generation of its multimodal decision model, available on Workers AI.
+- [Oumi Iris](https://oumi.ai/blog/iris-decision-model) - Hosted decision model that answers choice, yes/no, and score questions with a probability for every possible answer in a single pass.
+- [AgentScope Piccolo](https://github.com/agentscope-ai/Piccolo) - Apache-2.0 family of 4B, 9B, and 27B decision models with probabilities for agent tool review, context retention, and data workflows.
+- [basal](https://basal.si5.pl/en/) - Three families of decision models sharing one interface that returns choices, yes/no answers, scores, and other structured decisions with probabilities.
 
 ## Gateways
 
@@ -120,6 +123,7 @@
 - [AI SDK Core Decisions](https://ai-sdk.dev/docs/ai-sdk-core/decisions) - Vercel AI SDK documentation for `experimental_decide`, evaluating named questions against shared state with a decision model.
 - [laya-php](https://github.com/marcreichel/laya-php) - Laravel-ready PHP SDK for Laya that returns typed decisions with confidence scores from a self-hosted server.
 - [ContextGem](https://github.com/shcherbak-ai/contextgem) - Document extraction library that uses decision models alongside LLMs to answer yes/no, label, and scale questions with probabilities.
+- [Pi Decision Models](https://docs.earendil.com/pi/latest/models) - Pi documentation for configuring decision models as classifier models that return choices, yes/no answers, or scores with probabilities.
 
 ## Runtimes
 
@@ -140,6 +144,7 @@
 - [switch](https://github.com/osolmaz/switch) - Harness framework that runs a decision model in a loop, letting it pick among finite choices on each step.
 - [ippon](https://github.com/sqwishai/ippon) - Local runtime for decision models on Mac, processing text, audio, images, and video.
 - [JevAny](https://github.com/SimpleJev/JevAny) - Open infrastructure for training, evaluating, and deploying decision models that return choices and their probabilities.
+- [Clef on Ollama](https://ollama.com/blog/clef) - Ollama announcement of Cloudflare Clef for local or cloud use, turning text, JSON, or images and typed questions into decisions through a Jev-compatible interface.
 
 ## Articles and Press
 
@@ -188,6 +193,8 @@
 - [Not all decision models are created equal: model cascades need calibrated ones](https://samaya.ai/blog/calibrated-decision-models) - Samaya comparison of three decision models on search routing, examining how calibrated probabilities help escalate queries.
 - [MOBIUS-1 Flash: the Loop Transformer that decides](https://vllm-sr.ai/blog/mobius-1-flash/) - Release announcement from vLLM Semantic Router for an open 9B decision model that makes choices, answers yes or no, and gives scores.
 - [Do Gemini Decision 1 Thresholds Still Work on Decision 2?](https://www.edenai.co/post/gemini-decision-1-thresholds-decision-2) - Eden AI article on why thresholds and confidence gates tuned on Gemini Decision 1 must be recalibrated for Gemini Decision 2.
+- [Using Decision Models with A2UI](https://developers.googleblog.com/using-decision-models-with-a2ui/) - Google Developers Blog post on using a decision model to choose the components of an A2UI screen while an LLM writes the content.
+- [Decision Models for Security](https://latent.space/p/decision-models-security/) - Latent Space tests comparing Gemini, Jev, and Clef on blocking hijacked agent tool calls while allowing legitimate ones.
 
 ## Related
 
@@ -202,6 +209,7 @@
 - [codex-router](https://github.com/alexei-led/codex-router) - Codex CLI router that uses a classifier, Jev by default, to pick the model and reasoning effort for each turn.
 - [Codex Decision](https://github.com/elhaus-tools/Codex-Decision) - VS Code extension that trims repetitive lines from local Codex tool output using OpenAI Decisions by default, with optional TypeSafe Jev support.
 - [jevcore](https://github.com/PerryLink/jevcore) - TypeSafe Jev integration for DeepSeek Harness, MCP hosts, and plain Node that answers typed noul, choice, and score questions with probabilities.
+- [Cyber-Jev-Bench](https://github.com/inclusionAI/cyber-jev-bench) - Benchmark from inclusionAI for cybersecurity decisions across seven domains, with text and vision tasks, leaderboards, and model comparisons.
 
 ## Contributing
 
